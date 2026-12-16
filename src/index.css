@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #efefff;
+    color: #1a1a1a;
+  }
+
+  h1, h2, h3, .font-syne {
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Custom scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #efefff;
+}
+::-webkit-scrollbar-thumb {
+  background: #3947df;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2833a6;
+}
+
+/* Glassmorphism utility */
+.glass-nav {
+  background: rgba(239, 239, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(57, 71, 223, 0.12);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(57, 71, 223, 0.08);
+}
+
+/* Gentle pulse animation for floating WhatsApp button */
+@keyframes gentlePulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 10px 25px -5px rgba(16, 185, 129, 0.4);
+  }
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px 8px rgba(16, 185, 129, 0.65);
+  }
+}
+
+.animate-pulse-gentle {
+  animation: gentlePulse 2s infinite ease-in-out;
+}
+
+/* Continuous marquee animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 38s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Atacadão da Construção",
+  "description": "Loja de materiais de construção em Abadia de Goiás - GO. Materiais de qualidade com o menor preço da região, do alicerce ao acabamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
